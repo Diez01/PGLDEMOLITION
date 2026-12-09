@@ -1,217 +1,773 @@
 <!DOCTYPE html>
-<html lang="es">
-    <head>
-        <!--Metadatos-->
-        <meta charset="utf-8">
-        <meta name="author" content="Diego">
-        <meta name="description" content="PGL">
-        <!--Borrar?-->
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <!--Titulo-->
-        <title>PGL DEMOLITION</title>
-        <!--Bootstrap-->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-        <!--CSS-->
-        <link href="estilo.css" rel="stylesheet">
-        <!--Fonts-->
-        <link rel="shortcut icon" href="img/logo1.png">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    </head>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="PGL Demolition" />
+    <meta
+      name="description"
+      content="PGL Demolition delivers safe, reliable commercial and residential demolition, soil compaction, grading, excavation, driveway removal, and full site clean-up."
+    />
+    <meta name="theme-color" content="#0E1C3F" />
+    <title>PGL Demolition | Commercial &amp; Residential Demolition Services</title>
 
-    <body>
-        <!--Barra de navegacion-->
-        <nav class="navbar navbar-expand-md navbar-light">
-            
-            <div class="container-fluid">
-              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-              <div class="collapse navbar-collapse" id="navbar-toggler">
-                <a class="navbar-brand" href="#">
-                    <img src="img/logo2.png" width="70" alt="Logo de la pagina">
-                </a>
-                <ul class="navbar-nav d-flex justify-content-center align-items-center">
-                  <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#slider-id">Home</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#about-id">About us</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#services-id">Services</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="#contact-id">Contact</a>
-                  </li>
-                </ul>
+    <link rel="icon" type="image/png" href="img/logo1.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+
+  <body>
+    <!-- Sticky Header & Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="#home" aria-label="PGL Demolition Home">
+          <img
+            class="brand__logo"
+            src="img/logo1.png"
+            width="58"
+            height="58"
+            alt="PGL Demolition logo"
+          />
+          <span class="brand__text">
+            <span class="brand__name">PGL Demolition</span>
+            <span class="brand__sub">Commercial &amp; Residential</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-controls="nav-menu"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+        >
+          <span class="nav-toggle__bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a class="nav-link is-active" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#slider-id">Projects</a></li>
+            <li><a class="nav-link" href="#about-id">About Us</a></li>
+            <li><a class="nav-link" href="#services-id">Services</a></li>
+            <li><a class="nav-link" href="#contact-id">Contact</a></li>
+          </ul>
+          <a class="btn btn--primary btn--sm" href="#contact-id">Get a Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__media" aria-hidden="true">
+          <img
+            class="hero__bg"
+            src="img/Slider5.jpg"
+            alt=""
+            fetchpriority="high"
+          />
+          <div class="hero__scrim"></div>
+        </div>
+
+        <div class="container hero__body">
+          <div class="hero__content">
+            <p class="hero__eyebrow">Commercial &amp; Residential Services</p>
+            <h1 class="hero__title" id="hero-title">
+              Precision Demolition &amp; Complete Site Preparation
+            </h1>
+            <p class="hero__subtitle">
+              From structural teardowns and house demolition to precision grading,
+              compaction, and debris removal—PGL Demolition clears the way safely
+              and on schedule.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact-id" id="hero-cta-quote">
+                Request Free Estimate
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a class="btn btn--outline-light" href="#services-id" id="hero-cta-services">
+                Explore Services
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__strip">
+          <div class="container hero__strip-grid">
+            <div class="strip-item">
+              <span class="strip-item__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <div class="strip-item__label">
+                Safety-First Execution
+                <span class="strip-item__meta">Strict site protocols &amp; compliance</span>
               </div>
             </div>
-        </nav>
-        <!--Slider de Imágenes-->
-        <section id="slider-id" class="slider seccion-clara">
-            <h1></h1>
-            <h2></h2>
-            <!--Carrusel-->
-            <div id="carrusel-imagenes" class="carousel carousel-dark slide" data-bs-ride="carousel">
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <img class="slider-imagen" src="img/slider1.jpg" alt="Imagen 1">
-                    </div>
-                    <div class="carousel-item">
-                        <img class="slider-imagen" src="img/slider2.jpg" alt="Imagen 2">
-                    </div>
-                    <div class="carousel-item">
-                        <img class="slider-imagen" src="img/slider3.jpg" alt="Imagen 3">
-                    </div>
-                    <div class="carousel-item">
-                        <img class="slider-imagen" src="img/slider4.jpg" alt="Imagen 3">
-                    </div>
-                    <div class="carousel-item">
-                        <img class="slider-imagen" src="img/slider5.jpg" alt="Imagen 3">
-                    </div>
-                    <!-- Agrega más items de carrusel según sea necesario -->
-                </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#carrusel-imagenes" data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Anterior</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#carrusel-imagenes" data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Siguiente</span>
-                </button>
+
+            <div class="strip-item">
+              <span class="strip-item__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+                </svg>
+              </span>
+              <div class="strip-item__label">
+                Commercial &amp; Residential
+                <span class="strip-item__meta">Structures, homes &amp; driveways</span>
+              </div>
             </div>
-        </section>
-        <!--Hero-->
-        <section class="hero align-items-stretch">
-            <div class="hero-inferior">
-                <img class="hero-inferior-imagen img-fluid" src="img/logo3.png" alt="imagenHeroInferior">
+
+            <div class="strip-item">
+              <span class="strip-item__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 17h18"></path>
+                  <path d="M5 17V9l4-4h6l4 4v8"></path>
+                  <circle cx="8" cy="17" r="2"></circle>
+                  <circle cx="16" cy="17" r="2"></circle>
+                </svg>
+              </span>
+              <div class="strip-item__label">
+                Heavy-Duty Equipment
+                <span class="strip-item__meta">Excavators, loaders &amp; compactors</span>
+              </div>
             </div>
-        </section>
-        <!--Sobre mi-->
-        <section id="about-id" class="sobre-mi seccion-oscura">
-            <div class="contenedor">
-                <h2 class="seccion-titulo">About us</h2>
-                <p class="seccion-texto">Lorem ipsum dolor sit amet consectetur adipiscing elit sodales commodo, 
-                    blandit magnis mauris est tempus cursus conubia purus, cras tincidunt nec vulputate in ornare 
-                    accumsan himenaeos. Facilisi consequat ac justo conubia enim sociosqu, bibendum parturient 
-                    laoreet taciti nisi, vivamus mollis interdum primis tristique.</p>
+
+            <div class="strip-item">
+              <span class="strip-item__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div class="strip-item__label">
+                On-Schedule Turnaround
+                <span class="strip-item__meta">Clean lot ready for your next build</span>
+              </div>
             </div>
-        </section>
-        <!--Services-->
-        <section id="services-id" class="experiencia1 seccion-clara">
-            <div class="container text-center">
-                <h2 class="seccion-titulo">Services</h2>
-                <div class="row">
-                    <!--Demolition-->
-                    <div class="columna col-12 col-md-4">
-                        <i class="bi bi-x-diamond-fill"></i>
-                        <p class="experiencia1-titulo">Demolition</p>
-                        <p class="seccion-texto">Lorem ipsum dolor sit amet consectetur adipiscing, elit molestie dis fames 
-                            ante lectus, fringilla quis nisl etiam felis. Ultrices fermentum litora phasellus tristique platea
-                             cum, netus vulputate ullamcorper commodo sem, mi massa pulvinar lobortis facilisi.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Showcase Carousel -->
+      <section class="section section--light" id="slider-id" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header section-header--split" data-reveal>
+            <div>
+              <p class="eyebrow">Field Operations</p>
+              <h2 class="section-heading" id="projects-heading">Equipment &amp; Project Showcase</h2>
+              <p class="section-lead">
+                Take a closer look at our heavy demolition machinery, structural
+                teardowns, and clean-site execution across commercial and residential jobs.
+              </p>
+            </div>
+            <div class="carousel-controls" aria-label="Carousel controls">
+              <button
+                class="carousel-btn"
+                id="carousel-prev"
+                type="button"
+                aria-label="Previous project image"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg>
+              </button>
+              <button
+                class="carousel-btn"
+                id="carousel-next"
+                type="button"
+                aria-label="Next project image"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="carousel-shell"
+            id="project-carousel"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="PGL Demolition project photos"
+            data-reveal
+          >
+            <div class="carousel-stage">
+              <div class="carousel-track">
+                <figure class="carousel-slide is-active" data-slide="0">
+                  <img
+                    class="carousel-slide__img"
+                    src="img/Slider5.jpg"
+                    alt="Heavy hydraulic excavator breaking concrete and masonry rubble on a demolition site"
+                  />
+                  <figcaption class="carousel-slide__caption">
+                    <div>
+                      <h3 class="carousel-slide__title">Heavy Structural Demolition</h3>
+                      <p class="carousel-slide__desc">
+                        Controlled concrete breaking and rubble sorting for commercial pads.
+                      </p>
                     </div>
-                    <!--Compactation-->
-                    <div class="columna col-12 col-md-4">
-                        <i class="bi bi-x-diamond-fill"></i>
-                        <p class="experiencia1-titulo">Compactation</p>
-                        <p class="seccion-texto">Lorem ipsum dolor sit amet consectetur adipiscing, elit molestie dis fames
-                            ante lectus, fringilla quis nisl etiam felis. Ultrices fermentum litora phasellus tristique platea 
-                            cum, netus vulputate ullamcorper commodo sem, mi massa pulvinar lobortis facilisi.</p>
+                    <span class="carousel-counter">01 / 05</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="carousel-slide" data-slide="1">
+                  <img
+                    class="carousel-slide__img"
+                    src="img/slider2.jpg"
+                    alt="Excavator with hydraulic grapple arm clearing concrete wall and debris"
+                    loading="lazy"
+                  />
+                  <figcaption class="carousel-slide__caption">
+                    <div>
+                      <h3 class="carousel-slide__title">Precision Grapple &amp; Debris Clearing</h3>
+                      <p class="carousel-slide__desc">
+                        Selective material separation and safe removal near adjacent structures.
+                      </p>
                     </div>
-                    <!--Grading and Excavation-->
-                    <div class="columna col-12 col-md-4">
-                        <i class="bi bi-x-diamond-fill"></i>
-                        <p class="experiencia1-titulo">Grading and Excavation</p>
-                        <p class="seccion-texto">Lorem ipsum dolor sit amet consectetur adipiscing, elit molestie dis fames 
-                            ante lectus, fringilla quis nisl etiam felis. Ultrices fermentum litora phasellus tristique platea 
-                            cum, netus vulputate ullamcorper commodo sem, mi massa pulvinar lobortis facilisi.</p>
+                    <span class="carousel-counter">02 / 05</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="carousel-slide" data-slide="2">
+                  <img
+                    class="carousel-slide__img"
+                    src="img/slider3.jpg"
+                    alt="Multi-story reinforced concrete commercial building undergoing demolition"
+                    loading="lazy"
+                  />
+                  <figcaption class="carousel-slide__caption">
+                    <div>
+                      <h3 class="carousel-slide__title">Commercial Building Teardown</h3>
+                      <p class="carousel-slide__desc">
+                        Phased dismantling of multi-level concrete and steel frameworks.
+                      </p>
                     </div>
-                </div>
-                
-                <div class="row">
-                    <!--Clean/Up-->
-                    <div class="columna col-12 col-md-4">
-                        <i class="bi bi-x-diamond-fill"></i>
-                        <p class="experiencia1-titulo">Clean/Up</p>
-                        <p class="seccion-texto">Lorem ipsum dolor sit amet consectetur adipiscing, elit molestie dis fames 
-                            ante lectus, fringilla quis nisl etiam felis. Ultrices fermentum litora phasellus tristique platea 
-                            cum, netus vulputate ullamcorper commodo sem, mi massa pulvinar lobortis facilisi.</p>
+                    <span class="carousel-counter">03 / 05</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="carousel-slide" data-slide="3">
+                  <img
+                    class="carousel-slide__img"
+                    src="img/slider4.jpg"
+                    alt="Multiple demolition excavators clearing a large industrial structure at sunset"
+                    loading="lazy"
+                  />
+                  <figcaption class="carousel-slide__caption">
+                    <div>
+                      <h3 class="carousel-slide__title">Large-Scale Site Clearance</h3>
+                      <p class="carousel-slide__desc">
+                        Multi-machine coordination to meet tight redevelopment timelines.
+                      </p>
                     </div>
-                    <!--House Demolition-->
-                    <div class="columna col-12 col-md-4">
-                        <i class="bi bi-x-diamond-fill"></i>
-                        <p class="experiencia1-titulo">House Demolition</p>
-                        <p class="seccion-texto">Lorem ipsum dolor sit amet consectetur adipiscing, elit molestie dis fames 
-                            ante lectus, fringilla quis nisl etiam felis. Ultrices fermentum litora phasellus tristique platea 
-                            cum, netus vulputate ullamcorper commodo sem, mi massa pulvinar lobortis facilisi.</p>
+                    <span class="carousel-counter">04 / 05</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="carousel-slide" data-slide="4">
+                  <img
+                    class="carousel-slide__img"
+                    src="img/slider1.jpg"
+                    alt="Aging wooden residential structure scheduled for full house demolition"
+                    loading="lazy"
+                  />
+                  <figcaption class="carousel-slide__caption">
+                    <div>
+                      <h3 class="carousel-slide__title">Residential House Demolition</h3>
+                      <p class="carousel-slide__desc">
+                        Safe removal of weathered homes and structures ready for new construction.
+                      </p>
                     </div>
-                    <!--Driveway Removal-->
-                    <div class="columna col-12 col-md-4">
-                        <i class="bi bi-x-diamond-fill"></i>
-                        <p class="experiencia1-titulo">Driveway Removal</p>
-                        <p class="seccion-texto">Lorem ipsum dolor sit amet consectetur adipiscing, elit molestie dis fames 
-                            ante lectus, fringilla quis nisl etiam felis. Ultrices fermentum litora phasellus tristique platea 
-                            cum, netus vulputate ullamcorper commodo sem, mi massa pulvinar lobortis facilisi.</p>
-                    </div>
+                    <span class="carousel-counter">05 / 05</span>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="carousel-thumbs" role="tablist" aria-label="Select project image">
+              <button class="carousel-thumb is-active" type="button" role="tab" aria-selected="true" aria-label="View slide 1: Heavy Structural Demolition" data-target="0">
+                <img src="img/Slider5.jpg" alt="" />
+              </button>
+              <button class="carousel-thumb" type="button" role="tab" aria-selected="false" aria-label="View slide 2: Precision Grapple and Debris Clearing" data-target="1">
+                <img src="img/slider2.jpg" alt="" loading="lazy" />
+              </button>
+              <button class="carousel-thumb" type="button" role="tab" aria-selected="false" aria-label="View slide 3: Commercial Building Teardown" data-target="2">
+                <img src="img/slider3.jpg" alt="" loading="lazy" />
+              </button>
+              <button class="carousel-thumb" type="button" role="tab" aria-selected="false" aria-label="View slide 4: Large-Scale Site Clearance" data-target="3">
+                <img src="img/slider4.jpg" alt="" loading="lazy" />
+              </button>
+              <button class="carousel-thumb" type="button" role="tab" aria-selected="false" aria-label="View slide 5: Residential House Demolition" data-target="4">
+                <img src="img/slider1.jpg" alt="" loading="lazy" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section class="section section--dark" id="about-id" aria-labelledby="about-heading">
+        <div class="container about-grid">
+          <div class="about-visual" data-reveal>
+            <div class="about-visual__frame">
+              <img
+                src="img/slider2.jpg"
+                alt="PGL Demolition excavator operator clearing concrete rubble on site"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-visual__emblem">
+              <img src="img/logo1.png" width="52" height="52" alt="PGL emblem" />
+              <div class="about-visual__emblem-text">
+                <strong>PGL Demolition</strong>
+                <span>Commercial &amp; Residential</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy" data-reveal>
+            <div>
+              <p class="eyebrow">Who We Are</p>
+              <h2 class="section-heading" id="about-heading">
+                Built for Tough Jobs, Committed to Clean Results
+              </h2>
+            </div>
+
+            <p>
+              At PGL Demolition, every project starts with careful site assessment,
+              dependable equipment, and disciplined safety planning. Whether clearing
+              a single residential lot or taking down a commercial structure, our crew
+              handles the heavy work so your build can move forward without delays.
+            </p>
+            <p>
+              We manage the full ground-preparation workflow—from controlled demolition
+              and concrete haul-away to grading and soil compaction—leaving your
+              property level, clean, and ready for what comes next.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar">
+                <h3 class="pillar__title">Safety First</h3>
+                <p class="pillar__text">
+                  Careful perimeter control and dust mitigation on every job site.
+                </p>
+              </div>
+              <div class="pillar">
+                <h3 class="pillar__title">Reliable Crew</h3>
+                <p class="pillar__text">
+                  Experienced operators delivering transparent timelines and clear communication.
+                </p>
+              </div>
+              <div class="pillar">
+                <h3 class="pillar__title">Turnkey Prep</h3>
+                <p class="pillar__text">
+                  Demolition, haul-off, grading, and compaction under one roof.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="section section--concrete" id="services-id" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <p class="eyebrow">What We Do</p>
+            <h2 class="section-heading" id="services-heading">Our Core Services</h2>
+            <p class="section-lead">
+              End-to-end demolition and earthwork services tailored for homeowners,
+              contractors, and commercial developers.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <!-- 01 Demolition -->
+            <article class="service-card" data-reveal>
+              <div class="service-card__top">
+                <span class="service-card__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                  </svg>
+                </span>
+                <span class="service-card__num">01</span>
+              </div>
+              <h3 class="service-card__title">Demolition</h3>
+              <p class="service-card__desc">
+                Full and selective structural demolition for commercial buildings,
+                warehouses, garages, and outbuildings—executed cleanly with strict
+                safety standards.
+              </p>
+              <a class="service-card__link" href="#contact-id" data-service-select="Demolition">
+                Request quote
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- 02 Compaction -->
+            <article class="service-card" data-reveal>
+              <div class="service-card__top">
+                <span class="service-card__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3v12"></path>
+                    <path d="m8 11 4 4 4-4"></path>
+                    <rect x="3" y="18" width="18" height="3" rx="1"></rect>
+                  </svg>
+                </span>
+                <span class="service-card__num">02</span>
+              </div>
+              <h3 class="service-card__title">Compaction</h3>
+              <p class="service-card__desc">
+                Precision soil, gravel, and sub-base compaction to maximize ground
+                density and prevent future settling under slabs, foundations, and paving.
+              </p>
+              <a class="service-card__link" href="#contact-id" data-service-select="Compaction">
+                Request quote
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- 03 Grading and Excavation -->
+            <article class="service-card" data-reveal>
+              <div class="service-card__top">
+                <span class="service-card__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 20h20"></path>
+                    <path d="M4 16 10 9l4 4 6-7"></path>
+                    <path d="M16 6h4v4"></path>
+                  </svg>
+                </span>
+                <span class="service-card__num">03</span>
+              </div>
+              <h3 class="service-card__title">Grading &amp; Excavation</h3>
+              <p class="service-card__desc">
+                Accurate land leveling, rough and fine grading, trenching, and
+                foundation excavation engineered for proper drainage and site readiness.
+              </p>
+              <a class="service-card__link" href="#contact-id" data-service-select="Grading & Excavation">
+                Request quote
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- 04 Site Clean-Up -->
+            <article class="service-card" data-reveal>
+              <div class="service-card__top">
+                <span class="service-card__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 6h18"></path>
+                    <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                    <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+                    <path d="M10 11v6"></path>
+                    <path d="M14 11v6"></path>
+                  </svg>
+                </span>
+                <span class="service-card__num">04</span>
+              </div>
+              <h3 class="service-card__title">Site Clean-Up</h3>
+              <p class="service-card__desc">
+                Thorough hauling, sorting, and responsible disposal of concrete, wood,
+                brush, and construction debris so your lot is left spotless.
+              </p>
+              <a class="service-card__link" href="#contact-id" data-service-select="Site Clean-Up">
+                Request quote
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- 05 House Demolition -->
+            <article class="service-card" data-reveal>
+              <div class="service-card__top">
+                <span class="service-card__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"></path>
+                    <path d="M5 10v10h14V10"></path>
+                    <path d="M9 20v-6h6v6"></path>
+                  </svg>
+                </span>
+                <span class="service-card__num">05</span>
+              </div>
+              <h3 class="service-card__title">House Demolition</h3>
+              <p class="service-card__desc">
+                Complete residential teardowns handled from start to finish—protecting
+                neighboring properties while removing structures, slabs, and footings.
+              </p>
+              <a class="service-card__link" href="#contact-id" data-service-select="House Demolition">
+                Request quote
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- 06 Driveway Removal -->
+            <article class="service-card" data-reveal>
+              <div class="service-card__top">
+                <span class="service-card__icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 20 8 4"></path>
+                    <path d="M20 20 16 4"></path>
+                    <path d="M12 6v3"></path>
+                    <path d="M12 12v3"></path>
+                    <path d="M12 18v2"></path>
+                  </svg>
+                </span>
+                <span class="service-card__num">06</span>
+              </div>
+              <h3 class="service-card__title">Driveway Removal</h3>
+              <p class="service-card__desc">
+                Fast, clean breaking and removal of cracked concrete or asphalt
+                driveways, walkways, and patios with minimal disruption to landscaping.
+              </p>
+              <a class="service-card__link" href="#contact-id" data-service-select="Driveway Removal">
+                Request quote
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section section--dark" id="contact-id" aria-labelledby="contact-heading">
+        <div class="container contact-grid">
+          <div class="contact-info" data-reveal>
+            <div>
+              <p class="eyebrow">Contact Us</p>
+              <h2 class="section-heading" id="contact-heading">
+                Ready to Start Your Project?
+              </h2>
+              <p class="section-lead">
+                Reach out by phone, email, or the estimate form to discuss your site
+                scope, schedule a walkthrough, and receive a straightforward quote.
+              </p>
+            </div>
+
+            <div class="contact-channels">
+              <a class="contact-channel" href="tel:+11234567890" id="contact-phone-1">
+                <span class="contact-channel__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-channel__label">Primary Contact (Name 1)</span>
+                  <span class="contact-channel__value">(123) 456-7890</span>
+                </span>
+              </a>
+
+              <a class="contact-channel" href="tel:+11234567890" id="contact-phone-2">
+                <span class="contact-channel__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-channel__label">Estimates &amp; Dispatch (Name 2)</span>
+                  <span class="contact-channel__value">(123) 456-7890</span>
+                </span>
+              </a>
+
+              <a class="contact-channel" href="mailto:correo@correo.com" id="contact-email">
+                <span class="contact-channel__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-channel__label">Email</span>
+                  <span class="contact-channel__value">correo@correo.com</span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="quote-card" data-reveal>
+            <h3 class="quote-card__title">Request a Free Estimate</h3>
+            <p class="quote-card__sub">
+              Tell us about your project and we will get back to you promptly.
+            </p>
+
+            <form
+              class="quote-form"
+              id="quote-form"
+              name="estimate"
+              method="POST"
+              data-netlify="true"
+              novalidate
+            >
+              <input type="hidden" name="form-name" value="estimate" />
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="quote-name">Full Name</label>
+                  <input
+                    id="quote-name"
+                    name="name"
+                    type="text"
+                    placeholder="John Doe"
+                    autocomplete="name"
+                    required
+                  />
                 </div>
 
-            </div>
-        </section>
-
-        
-
-        <!--Contacto-->
-        <section id="contact-id" class="contacto seccion-oscura">
-            <div class="container">
-                <div class="container text-center rectangulo d-flex justify-content-evenly">
-                    <div class="row">
-                        <!--1Col-->
-                        <div class="col-12 col-md-4 seccion-titulo">
-                            Contact us
-                        </div>   
-                        <!--2Col-->
-                        <div class="col-12 col-md-4 descripcion">
-                            Contact me for more information. Contact me to start your project.
-                        </div>  
-                        <!--3Col-->  
-                        <div class="col-12 col-md-4">
-                            <div>
-                                Name1:(123)456-7890
-                            </div> 
-                            <div>
-                                Name2:(123)456-7890
-                            </div> 
-                        </div>
-                    </div>
+                <div class="form-field">
+                  <label for="quote-phone">Phone Number</label>
+                  <input
+                    id="quote-phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="(123) 456-7890"
+                    autocomplete="tel"
+                    required
+                  />
                 </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="quote-email">Email Address</label>
+                  <input
+                    id="quote-email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="quote-service">Service Needed</label>
+                  <select id="quote-service" name="service" required>
+                    <option value="">Select a service...</option>
+                    <option value="Demolition">Demolition</option>
+                    <option value="Compaction">Compaction</option>
+                    <option value="Grading & Excavation">Grading &amp; Excavation</option>
+                    <option value="Site Clean-Up">Site Clean-Up</option>
+                    <option value="House Demolition">House Demolition</option>
+                    <option value="Driveway Removal">Driveway Removal</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="quote-details">Project Details</label>
+                <textarea
+                  id="quote-details"
+                  name="details"
+                  placeholder="Share property type, approximate size, timeline, or location..."
+                  required
+                ></textarea>
+              </div>
+
+              <p class="form-status" id="quote-status" role="status" aria-live="polite"></p>
+
+              <button class="btn btn--primary btn--full" type="submit" id="quote-submit">
+                Send Estimate Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <span class="footer-brand__badge">
+              <img src="img/logo1.png" width="54" height="54" alt="PGL Demolition logo" />
+            </span>
+            <div>
+              <span class="footer-brand__name">PGL Demolition</span>
+              <span class="footer-brand__tagline">Commercial &amp; Residential Services</span>
             </div>
-        </section>
-        <!--Footer-->
-        <footer class="seccion-oscura d-flex flex-column align-items-center justify-content-center">
-            <img class="footer-icono" src="img/logo4.png" alt="logo--">
-            <div class="iconos-redes d-flex flex-wrap align-items-center justify-content-center">
-                <!--Threads-->
-                <a href="https://www.threads.net" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-threads"></i>
-                </a>
-                <!--Facebook-->
-                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-facebook"></i>
-                </a>
-                <!--Instagram-->
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-instagram"></i>
-                </a>
-                <!--Correo-->
-                <a href="mailto:correo@correo.com" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-envelope-at-fill"></i>
-                </a>
-            </div>
-            <div class="derechos-autor">&#169; 2023 PGL DEMOLITION - All rights reserved</div>
-        </footer>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
-    </body>
+          </div>
+
+          <ul class="footer-nav" aria-label="Footer navigation">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#slider-id">Projects</a></li>
+            <li><a href="#about-id">About Us</a></li>
+            <li><a href="#services-id">Services</a></li>
+            <li><a href="#contact-id">Contact</a></li>
+          </ul>
+
+          <div class="social-links" aria-label="Social media links">
+            <a
+              class="social-link"
+              href="https://www.threads.net"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Threads"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M15.5 11.5c0 2.5-1.5 4-3.5 4s-3.5-1.5-3.5-3.5S10 8.5 12 8.5c1.8 0 3.2 1.2 3.5 3 0 0 .5 4.5-3.5 4.5"></path>
+              </svg>
+            </a>
+            <a
+              class="social-link"
+              href="https://www.facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a
+              class="social-link"
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a
+              class="social-link"
+              href="mailto:correo@correo.com"
+              aria-label="Send email"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 PGL DEMOLITION &mdash; All rights reserved.</span>
+          <span>Demolition &bull; Compaction &bull; Grading &bull; Excavation &bull; Clean-Up</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js" defer></script>
+  </body>
 </html>
